@@ -22,8 +22,7 @@ function PokemonApplication () {
                         <option key={i} value={p.url}>{p.name}</option>
                     ))}
                 </select>
-                <button className="viewBtn" onClick={() => (chosenPokemon && (setUrlToSend(chosenPokemon), setViewDetails(true)))}>View Details</button>
-                {/* <button className="viewBtn" onClick={() => (chosenPokemon && setViewDetails(!viewDetails))}>{!viewDetails ? "View Details" : "Hide Details"}</button> */}
+                <button className="viewBtn" onClick={() => (chosenPokemon && (setUrlToSend(chosenPokemon), setViewDetails(true)))}>View Pokemon</button>
             </div>
             {viewDetails && <Pokemon pokemonUrl={urlToSend} />}
         </>

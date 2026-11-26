@@ -114,7 +114,6 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
-    /* background-color: #ffffc6; */
     border-radius: 1rem;
     margin-left: 1rem;
 }

@@ -29,7 +29,7 @@ function Flavor ({ flavorUrl }) {
     )}
 
     if (error) return <p>error</p>
-    //if (!typeIcon) return <p>{typeName}</p>
+
     return (
         <>
             <p className="pokeDesc">{flavorText}</p>

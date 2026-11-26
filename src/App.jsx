@@ -15,7 +15,7 @@ function App() {
       <div className="dexContainer">
         {showPokedex && <PokemonApplication />}
       </div>
-      <button className='bootPokedex' onClick={displayButton}>{showPokedex ? "Shutdown Pokedex": "Boot up Pokedex"}</button>
+      <button className='bootPokedex' onClick={displayButton}>{showPokedex ? "Shutdown Pokemon App": "Start Pokemon App"}</button>
 
     </div>
   )
